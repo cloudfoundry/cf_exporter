@@ -3,7 +3,7 @@ module github.com/cloudfoundry/cf_exporter/v2
 go 1.27.4
 
 require (
-	code.cloudfoundry.org/bbs v1.38.0
+	code.cloudfoundry.org/bbs v1.39.0
 	code.cloudfoundry.org/bbs/models v1.33.0
 	code.cloudfoundry.org/cli/v8 v8.19.1
 	code.cloudfoundry.org/lager/v3 v3.97.0
@@ -20,7 +20,7 @@ require (
 	code.cloudfoundry.org/bbs/encryption v1.31.0 // indirect
 	code.cloudfoundry.org/bbs/format v1.22.0 // indirect
 	code.cloudfoundry.org/bytefmt v0.100.0 // indirect
-	code.cloudfoundry.org/cfhttp/v2 v2.104.0 // indirect
+	code.cloudfoundry.org/cfhttp/v2 v2.105.0 // indirect
 	code.cloudfoundry.org/clock v1.98.0 // indirect
 	code.cloudfoundry.org/go-log-cache/v2 v2.0.7 // indirect
 	code.cloudfoundry.org/go-loggregator/v9 v9.2.1 // indirect
@@ -87,7 +87,7 @@ require (
 	golang.org/x/time v0.16.0 // indirect
 	golang.org/x/tools v0.53.0 // indirect
 	google.golang.org/genproto/googleapis/api v0.0.0-20261123191846-1e707ab9fbc2 // indirect
-	google.golang.org/genproto/googleapis/rpc v0.0.0-20261123191846-1e707ab9fbc2 // indirect
+	google.golang.org/genproto/googleapis/rpc v0.0.0-20261130183617-828f6ef09496 // indirect
 	google.golang.org/grpc v1.85.0 // indirect
 	google.golang.org/protobuf v1.36.12 // indirect
 	gopkg.in/cheggaaa/pb.v1 v1.0.28 // indirect
