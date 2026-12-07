@@ -3,6 +3,8 @@ set -euo pipefail
 
 : "${GITHUB_REPOSITORY:?}" "${HEAD_SHA:?}"
 
+# Find the unique open Dependabot PR whose current head is the tested commit.
+# Reject malformed API responses rather than silently skipping approval.
 pr_pages=$(gh api --paginate --slurp "repos/$GITHUB_REPOSITORY/commits/$HEAD_SHA/pulls?per_page=100")
 pr_numbers=$(jq -c --arg repo "$GITHUB_REPOSITORY" --arg sha "$HEAD_SHA" '
   if type != "array" or length == 0 or any(.[]; type != "array") then
@@ -40,6 +42,7 @@ if [[ $eligible_pr != true ]]; then
   exit 0
 fi
 
+# Reject human or unverified commits and changes made since the test run.
 commit_pages=$(gh api --paginate --slurp "repos/$GITHUB_REPOSITORY/pulls/$number/commits?per_page=100")
 commit_count=$(jq -r '.commits' <<<"$pr")
 eligible_commits=$(jq -r --argjson count "$commit_count" --arg sha "$HEAD_SHA" '
