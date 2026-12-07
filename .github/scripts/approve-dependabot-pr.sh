@@ -3,7 +3,7 @@ set -euo pipefail
 
 : "${GITHUB_REPOSITORY:?}" "${HEAD_SHA:?}"
 
-# Find the unique open Dependabot PR whose current head is the tested commit.
+# Find the unique ready Dependabot PR whose current head is the tested commit.
 # Reject malformed API responses rather than silently skipping approval.
 pr_pages=$(gh api --paginate --slurp "repos/$GITHUB_REPOSITORY/commits/$HEAD_SHA/pulls?per_page=100")
 pr_numbers=$(jq -c --arg repo "$GITHUB_REPOSITORY" --arg sha "$HEAD_SHA" '
@@ -11,34 +11,34 @@ pr_numbers=$(jq -c --arg repo "$GITHUB_REPOSITORY" --arg sha "$HEAD_SHA" '
     error("Invalid pull request list response")
   else
     [ .[][] |
-      if (.number | type) != "number" or (.state | type) != "string"
+      if (.number | type) != "number" or (.state | type) != "string" or (.draft | type) != "boolean"
         or (.user.login | type) != "string" or (.head.sha | type) != "string" then
         error("Invalid pull request in list response")
       else
-        select(.state == "open" and .user.login == "dependabot[bot]")
+        select(.state == "open" and .draft == false and .user.login == "dependabot[bot]")
         | select(.head.repo.full_name == $repo and .base.repo.full_name == $repo)
         | select(.head.sha == $sha) | .number
       end ]
   end' <<<"$pr_pages")
 
 if [[ $(jq 'length' <<<"$pr_numbers") != 1 ]]; then
-  echo "No unique open Dependabot PR matches the tested commit; skipping approval."
+  echo "No unique ready Dependabot PR matches the tested commit; skipping approval."
   exit 0
 fi
 
 number=$(jq -r '.[0]' <<<"$pr_numbers")
 pr=$(gh api "repos/$GITHUB_REPOSITORY/pulls/$number")
 eligible_pr=$(jq -r --arg sha "$HEAD_SHA" --arg repo "$GITHUB_REPOSITORY" '
-  if (.state | type) != "string" or (.user.login | type) != "string"
+  if (.state | type) != "string" or (.draft | type) != "boolean" or (.user.login | type) != "string"
     or (.head.sha | type) != "string" or (.commits | type) != "number" then
     error("Invalid pull request response")
   else
-    (.state == "open" and .user.login == "dependabot[bot]")
+    (.state == "open" and .draft == false and .user.login == "dependabot[bot]")
     and (.head.sha == $sha and .head.repo.full_name == $repo)
     and (.base.repo.full_name == $repo and .commits > 0)
   end' <<<"$pr")
 if [[ $eligible_pr != true ]]; then
-  echo "PR changed after the test run; skipping approval."
+  echo "PR is no longer eligible after the test run; skipping approval."
   exit 0
 fi
 
