@@ -1,6 +1,6 @@
 module github.com/cloudfoundry/cf_exporter/v2
 
-go 1.27.4
+go 1.27.5
 
 require (
 	code.cloudfoundry.org/bbs v1.39.0
