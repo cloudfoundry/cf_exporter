@@ -2,7 +2,7 @@ name: Auto Approve
 
 on:
   workflow_run:
-    workflows: [PR tests]
+    workflows: [tests]
     types: [completed]
 
 permissions:

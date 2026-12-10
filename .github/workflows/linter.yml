@@ -1,6 +1,13 @@
 name: linter
 
-on: push
+on:
+  push:
+    branches: [master]
+  pull_request:
+    types: [opened, synchronize, reopened, ready_for_review]
+
+permissions:
+  contents: read
 
 jobs:
   linter:
@@ -10,6 +17,7 @@ jobs:
         uses: actions/checkout@v7
         with:
           fetch-depth: 0
+          persist-credentials: false
 
       - name: set up go
         uses: actions/setup-go@v7
