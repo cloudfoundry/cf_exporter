@@ -3,13 +3,13 @@
 code.cloudfoundry.org/bbs
 code.cloudfoundry.org/bbs/events
 code.cloudfoundry.org/bbs/trace
-# code.cloudfoundry.org/bbs/encryption v1.31.0
+# code.cloudfoundry.org/bbs/encryption v1.35.0
 ## explicit; go 1.26.2
 code.cloudfoundry.org/bbs/encryption
-# code.cloudfoundry.org/bbs/format v1.22.0
+# code.cloudfoundry.org/bbs/format v1.24.0
 ## explicit; go 1.26.2
 code.cloudfoundry.org/bbs/format
-# code.cloudfoundry.org/bbs/models v1.34.0
+# code.cloudfoundry.org/bbs/models v1.37.0
 ## explicit; go 1.26.2
 code.cloudfoundry.org/bbs/models
 # code.cloudfoundry.org/bytefmt v0.100.0
@@ -176,7 +176,7 @@ github.com/google/go-cmp/cmp/internal/diff
 github.com/google/go-cmp/cmp/internal/flags
 github.com/google/go-cmp/cmp/internal/function
 github.com/google/go-cmp/cmp/internal/value
-# github.com/google/pprof v0.0.0-20261118010117-084b33a85f63
+# github.com/google/pprof v0.0.0-20261207092506-5fc685c84086
 ## explicit; go 1.26.0
 github.com/google/pprof/profile
 # github.com/google/uuid v1.6.0
@@ -247,7 +247,7 @@ github.com/onsi/ginkgo/reporters/stenographer
 github.com/onsi/ginkgo/reporters/stenographer/support/go-colorable
 github.com/onsi/ginkgo/reporters/stenographer/support/go-isatty
 github.com/onsi/ginkgo/types
-# github.com/onsi/ginkgo/v2 v2.34.0
+# github.com/onsi/ginkgo/v2 v2.35.0
 ## explicit; go 1.25.0
 github.com/onsi/ginkgo/v2/config
 github.com/onsi/ginkgo/v2/formatter
