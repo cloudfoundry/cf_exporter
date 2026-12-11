@@ -3,7 +3,7 @@ module github.com/cloudfoundry/cf_exporter/v2
 go 1.27.5
 
 require (
-	code.cloudfoundry.org/bbs v1.39.0
+	code.cloudfoundry.org/bbs v1.42.0
 	code.cloudfoundry.org/bbs/models v1.37.0
 	code.cloudfoundry.org/cli/v8 v8.19.1
 	code.cloudfoundry.org/lager/v3 v3.98.0
