@@ -4,7 +4,7 @@ go 1.27.5
 
 require (
 	code.cloudfoundry.org/bbs v1.39.0
-	code.cloudfoundry.org/bbs/models v1.34.0
+	code.cloudfoundry.org/bbs/models v1.37.0
 	code.cloudfoundry.org/cli/v8 v8.19.1
 	code.cloudfoundry.org/lager/v3 v3.97.0
 	github.com/alecthomas/kingpin/v2 v2.4.0
@@ -17,8 +17,8 @@ require (
 )
 
 require (
-	code.cloudfoundry.org/bbs/encryption v1.31.0 // indirect
-	code.cloudfoundry.org/bbs/format v1.22.0 // indirect
+	code.cloudfoundry.org/bbs/encryption v1.35.0 // indirect
+	code.cloudfoundry.org/bbs/format v1.24.0 // indirect
 	code.cloudfoundry.org/bytefmt v0.100.0 // indirect
 	code.cloudfoundry.org/cfhttp/v2 v2.105.0 // indirect
 	code.cloudfoundry.org/clock v1.98.0 // indirect
@@ -48,7 +48,7 @@ require (
 	github.com/gogo/protobuf v1.3.2 // indirect
 	github.com/golang-jwt/jwt/v5 v5.3.1 // indirect
 	github.com/google/go-cmp v0.7.0 // indirect
-	github.com/google/pprof v0.0.0-20261118010117-084b33a85f63 // indirect
+	github.com/google/pprof v0.0.0-20261207092506-5fc685c84086 // indirect
 	github.com/google/uuid v1.6.0 // indirect
 	github.com/grpc-ecosystem/grpc-gateway/v2 v2.34.0 // indirect
 	github.com/jessevdk/go-flags v1.6.1 // indirect
@@ -62,7 +62,7 @@ require (
 	github.com/modern-go/reflect2 v1.0.3-0.20250322232337-35a7c28c31ee // indirect
 	github.com/munnerz/goautoneg v0.0.0-20191010083416-a7dc8b61c822 // indirect
 	github.com/nxadm/tail v1.4.8 // indirect
-	github.com/onsi/ginkgo/v2 v2.34.0 // indirect
+	github.com/onsi/ginkgo/v2 v2.35.0 // indirect
 	github.com/openzipkin/zipkin-go v0.4.3 // indirect
 	github.com/pandatix/go-abnf v0.5.5 // indirect
 	github.com/prometheus/client_model v0.6.3 // indirect
