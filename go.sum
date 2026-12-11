@@ -26,8 +26,8 @@ code.cloudfoundry.org/gofileutils v0.0.0-20170111115228-4d0c80011a0f h1:UrKzEwTg
 code.cloudfoundry.org/gofileutils v0.0.0-20170111115228-4d0c80011a0f/go.mod h1:sk5LnIjB/nIEU7yP5sDQExVm62wu0pBh3yrElngUisI=
 code.cloudfoundry.org/jsonry v1.1.4 h1:P9N7IlH1/4aRCLcXLgLFj1hkcBmV7muijJzY+K6U4hE=
 code.cloudfoundry.org/jsonry v1.1.4/go.mod h1:6aKilShQP7w/Ez76h1El2/n9y2OkHuU56nKSBB9Gp0A=
-code.cloudfoundry.org/lager/v3 v3.97.0 h1:rbENHk56U4MpTkWJ7bmm0il9iu7ugLYItCP0aa+nKvg=
-code.cloudfoundry.org/lager/v3 v3.97.0/go.mod h1:jBRgS/HFbvVbw6LE/0ERvaTK2h2zss/M/nT0Qut0Q2o=
+code.cloudfoundry.org/lager/v3 v3.98.0 h1:hV1wJX0qwiEybeqjzH12Crht7aj3A7EEDn5sOvVZRfk=
+code.cloudfoundry.org/lager/v3 v3.98.0/go.mod h1:eymhxd4Q7nYWzJGC50Ues8+GZP24wNbrQKucKjSpYdk=
 code.cloudfoundry.org/tlsconfig v0.74.0 h1:X3SE2zSCNsRoegpGHGh3XrgAyL0AtARUphRq36cPK9s=
 code.cloudfoundry.org/tlsconfig v0.74.0/go.mod h1:907rmG2JczfH+ZIn4hp7gtPK7jY/yWbp8LIPpCd08Hk=
 code.cloudfoundry.org/ykk v0.0.0-20170424192843-e4df4ce2fd4d h1:M+zXqtXJqcsmpL76aU0tdl1ho23eYa4axYoM4gD62UA=
