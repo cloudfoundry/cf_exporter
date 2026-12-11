@@ -6,7 +6,7 @@ require (
 	code.cloudfoundry.org/bbs v1.39.0
 	code.cloudfoundry.org/bbs/models v1.37.0
 	code.cloudfoundry.org/cli/v8 v8.19.1
-	code.cloudfoundry.org/lager/v3 v3.97.0
+	code.cloudfoundry.org/lager/v3 v3.98.0
 	github.com/alecthomas/kingpin/v2 v2.4.0
 	github.com/cloudfoundry-community/go-cf-clients-helper/v2 v2.15.0
 	github.com/onsi/ginkgo v1.16.5
