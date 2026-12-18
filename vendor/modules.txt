@@ -87,8 +87,8 @@ code.cloudfoundry.org/jsonry
 code.cloudfoundry.org/jsonry/internal/errorcontext
 code.cloudfoundry.org/jsonry/internal/path
 code.cloudfoundry.org/jsonry/internal/tree
-# code.cloudfoundry.org/lager/v3 v3.98.0
-## explicit; go 1.26.0
+# code.cloudfoundry.org/lager/v3 v3.99.0
+## explicit; go 1.26.7
 code.cloudfoundry.org/lager/v3
 code.cloudfoundry.org/lager/v3/internal/truncate
 # code.cloudfoundry.org/tlsconfig v0.75.0
