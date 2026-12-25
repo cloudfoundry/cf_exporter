@@ -3,7 +3,7 @@ module github.com/cloudfoundry/cf_exporter/v2
 go 1.27.5
 
 require (
-	code.cloudfoundry.org/bbs v1.44.0
+	code.cloudfoundry.org/bbs v1.45.0
 	code.cloudfoundry.org/bbs/models v1.40.0
 	code.cloudfoundry.org/cli/v8 v8.19.1
 	code.cloudfoundry.org/lager/v3 v3.100.0
@@ -20,12 +20,12 @@ require (
 	code.cloudfoundry.org/bbs/encryption v1.37.0 // indirect
 	code.cloudfoundry.org/bbs/format v1.25.0 // indirect
 	code.cloudfoundry.org/bytefmt v0.100.0 // indirect
-	code.cloudfoundry.org/cfhttp/v2 v2.106.0 // indirect
-	code.cloudfoundry.org/clock v1.99.0 // indirect
+	code.cloudfoundry.org/cfhttp/v2 v2.107.0 // indirect
+	code.cloudfoundry.org/clock v1.100.0 // indirect
 	code.cloudfoundry.org/go-log-cache/v2 v2.0.7 // indirect
 	code.cloudfoundry.org/go-loggregator/v9 v9.2.1 // indirect
 	code.cloudfoundry.org/jsonry v1.1.4 // indirect
-	code.cloudfoundry.org/tlsconfig v0.75.0 // indirect
+	code.cloudfoundry.org/tlsconfig v0.76.0 // indirect
 	code.cloudfoundry.org/ykk v0.0.0-20170424192843-e4df4ce2fd4d // indirect
 	github.com/Azure/go-ansiterm v0.0.0-20261013165250-51075c6ea6bc // indirect
 	github.com/Masterminds/semver/v3 v3.5.0 // indirect
@@ -76,7 +76,7 @@ require (
 	github.com/xhit/go-str2duration/v2 v2.1.0 // indirect
 	go.yaml.in/yaml/v2 v2.4.5 // indirect
 	go.yaml.in/yaml/v3 v3.0.6 // indirect
-	golang.org/x/crypto v0.61.0 // indirect
+	golang.org/x/crypto v0.62.0 // indirect
 	golang.org/x/mod v0.44.0 // indirect
 	golang.org/x/net v0.65.0 // indirect
 	golang.org/x/oauth2 v0.38.0 // indirect
@@ -87,7 +87,7 @@ require (
 	golang.org/x/time v0.16.0 // indirect
 	golang.org/x/tools v0.54.0 // indirect
 	google.golang.org/genproto/googleapis/api v0.0.0-20261123191846-1e707ab9fbc2 // indirect
-	google.golang.org/genproto/googleapis/rpc v0.0.0-20261214173527-5f09e1c32006 // indirect
+	google.golang.org/genproto/googleapis/rpc v0.0.0-20261221170044-6871568f69e5 // indirect
 	google.golang.org/grpc v1.86.0 // indirect
 	google.golang.org/protobuf v1.36.12 // indirect
 	gopkg.in/cheggaaa/pb.v1 v1.0.28 // indirect

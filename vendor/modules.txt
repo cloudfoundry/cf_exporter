@@ -1,4 +1,4 @@
-# code.cloudfoundry.org/bbs v1.44.0
+# code.cloudfoundry.org/bbs v1.45.0
 ## explicit; go 1.27.3
 code.cloudfoundry.org/bbs
 code.cloudfoundry.org/bbs/events
@@ -15,8 +15,8 @@ code.cloudfoundry.org/bbs/models
 # code.cloudfoundry.org/bytefmt v0.100.0
 ## explicit; go 1.26.0
 code.cloudfoundry.org/bytefmt
-# code.cloudfoundry.org/cfhttp/v2 v2.106.0
-## explicit; go 1.26.0
+# code.cloudfoundry.org/cfhttp/v2 v2.107.0
+## explicit; go 1.26.7
 code.cloudfoundry.org/cfhttp/v2
 # code.cloudfoundry.org/cli/v8 v8.19.1
 ## explicit; go 1.26.9
@@ -70,8 +70,8 @@ code.cloudfoundry.org/cli/v8/util/trace
 code.cloudfoundry.org/cli/v8/util/ui
 code.cloudfoundry.org/cli/v8/util/unique
 code.cloudfoundry.org/cli/v8/version
-# code.cloudfoundry.org/clock v1.99.0
-## explicit; go 1.26.0
+# code.cloudfoundry.org/clock v1.100.0
+## explicit; go 1.26.7
 code.cloudfoundry.org/clock
 # code.cloudfoundry.org/go-log-cache/v2 v2.0.7
 ## explicit; go 1.21
@@ -91,7 +91,7 @@ code.cloudfoundry.org/jsonry/internal/tree
 ## explicit; go 1.26.7
 code.cloudfoundry.org/lager/v3
 code.cloudfoundry.org/lager/v3/internal/truncate
-# code.cloudfoundry.org/tlsconfig v0.75.0
+# code.cloudfoundry.org/tlsconfig v0.76.0
 ## explicit; go 1.27.3
 code.cloudfoundry.org/tlsconfig
 # code.cloudfoundry.org/ykk v0.0.0-20170424192843-e4df4ce2fd4d
@@ -347,7 +347,7 @@ go.yaml.in/yaml/v2
 # go.yaml.in/yaml/v3 v3.0.6
 ## explicit; go 1.16
 go.yaml.in/yaml/v3
-# golang.org/x/crypto v0.61.0
+# golang.org/x/crypto v0.62.0
 ## explicit; go 1.26.0
 golang.org/x/crypto/blowfish
 golang.org/x/crypto/chacha20
@@ -444,7 +444,7 @@ golang.org/x/tools/internal/versions
 google.golang.org/genproto/googleapis/api
 google.golang.org/genproto/googleapis/api/annotations
 google.golang.org/genproto/googleapis/api/httpbody
-# google.golang.org/genproto/googleapis/rpc v0.0.0-20261214173527-5f09e1c32006
+# google.golang.org/genproto/googleapis/rpc v0.0.0-20261221170044-6871568f69e5
 ## explicit; go 1.26.0
 google.golang.org/genproto/googleapis/rpc/status
 # google.golang.org/grpc v1.86.0
